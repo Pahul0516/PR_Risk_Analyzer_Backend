@@ -76,11 +76,6 @@ Both downloads happen once. `nomic-embed-text` is ~274 MB; `qwen2.5-coder:7b` is
 
 ### 3. Clone and configure
 
-```bash
-git clone <repo-url>
-cd "PR Risk Analyzer/PR Risk Analyzer"
-```
-
 Create `appsettings.Development.json` (this file is git-ignored — never commit it):
 
 ```json
