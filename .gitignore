@@ -1,0 +1,16 @@
+## .NET / Visual Studio
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.db
+*.db-shm
+*.db-wal
+
+## Secrets — never commit
+appsettings.Development.json
+
+## OS
+.DS_Store
+Thumbs.db
